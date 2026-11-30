@@ -7,6 +7,13 @@
     "appIcon": "https://raw.githubusercontent.com/gustavoclimaco/voltdash-apks/main/microg.png"
   },
   {
+    "appName": "YouTube Morphe",
+    "appVersion": "21.04.223",
+    "appPackageName": "app.morphe.android.youtube",
+    "appLink": "https://www.dropbox.com/scl/fi/vitsi3jirb528zvx8v7fb/YouTube-Morphe-21.04.223-arm64.apk?rlkey=21ph7l7mvvmfcyypw04s8i5d5&st=kgykkfei&dl=1",
+    "appIcon": "https://raw.githubusercontent.com/gustavoclimaco/voltdash-apks/main/morphe.png"
+  },
+  {
     "appName": "Waze",
     "appVersion": "4.81.0.4",
     "appPackageName": "com.waze",
