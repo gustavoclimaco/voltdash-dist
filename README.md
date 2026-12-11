@@ -1,14 +1,22 @@
-# VoltDash — Distribuição
+# VoltDash
 
-Arquivos públicos de distribuição do VoltDash (head unit GWM/Haval):
+VoltDash é um produto **comercial e proprietário** para as centrais multimídia GWM/Haval.
+O código-fonte é privado.
 
-- `apps.json` — catálogo da aba "Instalar Apps".
-- APKs do app são publicados via Releases deste repositório.
+## Como obter
 
-Os temas do cluster são distribuídos dentro do próprio aplicativo.
+Instalação e atualizações são feitas **exclusivamente** pelo site oficial
+[voltdash.com.br](https://voltdash.com.br), com a licença vinculada ao chassi do veículo.
 
-O código-fonte do VoltDash é privado. Este repositório contém apenas artefatos
-de distribuição.
+## O que há neste repositório
 
-VoltDash — por Gustavo Brites, baseado no projeto Haval Impulse original
-(bobaoapae, licença MIT — ver `LICENSE` e `LICENSE-VOLTDASH`).
+- **Versão clássica `v1.0.1.700`**: a última da linha 1.x, congelada. Fica aqui como
+  caminho de volta para quem já é cliente e só funciona com licença ativa.
+- `apps.json`, `bloqueio.json` e `versao.json`: arquivos de serviço lidos pelo aplicativo.
+
+Novas versões não são publicadas neste repositório.
+
+## Licença
+
+Uso, cópia, redistribuição ou modificação sem licença são proibidos. Ver [LICENSE](LICENSE).
+Avisos de terceiros em [AVISOS-DE-TERCEIROS.txt](AVISOS-DE-TERCEIROS.txt).
