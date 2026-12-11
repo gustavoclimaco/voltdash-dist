@@ -1,7 +1,7 @@
 Avisos de terceiros do VoltDash
 
 O VoltDash contém partes de código derivadas do projeto Haval Impulse, distribuído sob a
-licença MIT. Base de referência: 06/07/2026.
+licença MIT. Versão de referência: a disponibilizada sob licença MIT em 15/08/2026.
 
 --------------------------------------------------------------------------------
 MIT License
