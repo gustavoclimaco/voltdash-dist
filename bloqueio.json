@@ -1,6 +1,13 @@
 {
-  "versao": 1,
+  "versao": 2,
   "bloqueados": [
-    "60081"
+    "60081",
+    "29683"
+  ],
+  "bloqueadosHash": [
+    "851003bedd03d7d9132edd71b39d96afd277624d36753bc6a713b530af056484"
+  ],
+  "centrais": [
+    "2519f467afe0cb2e"
   ]
 }
