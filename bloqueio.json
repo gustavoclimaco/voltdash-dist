@@ -2,9 +2,12 @@
   "versao": 2,
   "bloqueados": [
     "60081",
-    "29683"
+    "29683",
+    "35104"
   ],
-  "bloqueadosHash": [],
+  "bloqueadosHash": [
+    "d35b2811c090303307324ab2906bd00549ca7104de70bae719e808270f84b943"
+  ],
   "centrais": [
     "2519f467afe0cb2e"
   ]
