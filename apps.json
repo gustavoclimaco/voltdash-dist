@@ -1,14 +1,14 @@
 [
   {
-    "appName": "microG (GmsCore) para o YouTube Morphe",
-    "appVersion": "0.3.13.2.250932",
+    "appName": "microG (Login Google)",
+    "appVersion": "0.3.13",
     "appPackageName": "app.revanced.android.gms",
     "appLink": "https://github.com/ReVanced/GmsCore/releases/download/v0.3.13.2.250932/app.revanced.android.gms-250932004-signed.apk",
     "appIcon": "https://raw.githubusercontent.com/gustavoclimaco/voltdash-apks/main/microg.png"
   },
    {
     "appName": "Google Maps Morphe",
-    "appVersion": "26.40.02.989295350",
+    "appVersion": "26.40.02",
     "appPackageName": "app.morphe.android.apps.maps",
     "appLink": "https://www.dropbox.com/scl/fi/808blamk1xducmhcv00b9/GoogleMaps-26.40.02-microG-arm64.apk?rlkey=jvao73t03sn998ik4b8uu5ex9&st=1gcks0q0&dl=1",
     "appIcon": "https://raw.githubusercontent.com/gustavoclimaco/voltdash-apks/main/mapa.png"
