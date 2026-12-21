@@ -6,6 +6,13 @@
     "appLink": "https://github.com/ReVanced/GmsCore/releases/download/v0.3.13.2.250932/app.revanced.android.gms-250932004-signed.apk",
     "appIcon": "https://raw.githubusercontent.com/gustavoclimaco/voltdash-apks/main/microg.png"
   },
+  {
+    "appName": "Youtube Music Morphe",
+    "appVersion": "9.35.54",
+    "appPackageName": "app.morphe.android.apps.youtube.music",
+    "appLink": "https://www.dropbox.com/scl/fi/10sxqw4n29lymqyji2ug3/YouTubeMusic-9.35.54-microG-arm64.apk?rlkey=ohuk85cdmo3xmtg8cgk7mo0a5&st=y0twrkyp&dl=1",
+    "appIcon": "https://raw.githubusercontent.com/gustavoclimaco/voltdash-apks/main/youtube-music.png"
+  },
    {
     "appName": "Google Maps Morphe",
     "appVersion": "26.40.02",
